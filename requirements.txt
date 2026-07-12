@@ -1,0 +1,10 @@
+numpy==2.4.6
+numba==0.66.0
+pandas==2.2.3
+scikit-learn==1.6.1
+catboost==1.2.8
+lightgbm==4.6.0
+xgboost==3.0.2
+shap==0.48.0
+matplotlib==3.10.1
+seaborn==0.13.2
