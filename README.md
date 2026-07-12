@@ -227,6 +227,6 @@ Important predictive features included:
 
 **Menekşe Ayhan**
 
-Clinical Research Coordinator | Data Scientist
+Clinical Research Coordinator | Data Analyst & Data Scientist
 
 ---
