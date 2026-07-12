@@ -34,6 +34,10 @@ The dataset was developed using information collected from:
 
 The final dataset represents aggregated clinical trial/cohort-level information from completed respiratory disease trials.
 
+Dataset repository:
+
+https://github.com/AstraZeneca/CTELC-Patient-Attrition-Model/blob/master/data/analysis_ready/Indexed_Analysis_Ready.csv
+
 ## Dataset Characteristics
 
 - Therapeutic area: Respiratory diseases
